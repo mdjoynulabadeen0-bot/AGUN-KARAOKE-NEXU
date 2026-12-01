@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "AGUN KARAOKE STUDIO",
+  "short_name": "AGUN KARAOKE",
+  "description": "AGUN KARAOKE STUDIO",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#080b18",
+  "theme_color": "#080b18",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/Swsx2WHT/file-000000006f44820b96bf1bcaa560c82e.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.ibb.co/Swsx2WHT/file-000000006f44820b96bf1bcaa560c82e.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
